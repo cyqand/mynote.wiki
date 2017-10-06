@@ -1,0 +1,12 @@
+##1、安装tomcat和配置他的环境变量：#
+![pic1](C:\Users\Administrator\Desktop\图片1.png)
+![pic2](C:\Users\Administrator\Desktop\图片2.png)
+tomcat配置环境变量：
+       变量名：CATALINA_BASE
+       变量值：C:\apache-tomcat-7.0.22;
+       再次新建：
+       变量名：CATALINA_HOME
+       变量值：C:\apache-tomcat-7.0.22;
+       点击确定后在classpath中加入%CATALINA_HOME%\common\lib\servlet-api.jar;
+       在path中加入%CATALINA_HOME%\lib;
+![pic3](C:\Users\Administrator\Desktop\图片3.png)
